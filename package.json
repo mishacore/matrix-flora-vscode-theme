@@ -1,0 +1,52 @@
+{
+  "name": "matrix-flora-vscode-theme",
+  "displayName": "Matrix Flora",
+  "description": "Deep forest green dark theme with distinct semantic syntax highlighting.",
+  "version": "0.0.1",
+  "publisher": "mishacore",
+  "license": "MIT",
+  "icon": "images/matrix-flora-logo.png",
+  "galleryBanner": {
+    "color": "#101E17",
+    "theme": "dark"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/mishatoshi/matrix-flora-theme"
+  },
+  "bugs": {
+    "url": "https://github.com/mishatoshi/matrix-flora-theme/issues"
+  },
+  "engines": {
+    "vscode": "^1.146.0"
+  },
+  "categories": [
+    "Themes"
+  ],
+  "keywords": [
+    "theme",
+    "color-theme",
+    "dark",
+    "dark-theme",
+    "matrix",
+    "flora",
+    "forest",
+    "green",
+    "nature",
+    "emerald",
+    "mint",
+    "cyberpunk",
+    "semantic-highlighting",
+    "eye-care",
+    "modern"
+  ],
+  "contributes": {
+    "themes": [
+      {
+        "label": "Matrix Flora",
+        "uiTheme": "vs-dark",
+        "path": "./themes/matrix-flora-color-theme.json"
+      }
+    ]
+  }
+}
